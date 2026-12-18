@@ -1,27 +1,30 @@
-[  {
+
     "kernelSource": {
-      "name": "android_device_samsung_c2q_stock_kernel",
-      "repo": "https://github.com/sigbin35/android_device_samsung_c2q_stock_kernel.git",
+      "name": "android_kernel_xiaomi_spring",
+      "repo": "https://github.com/sigbin35/android_kernel_xiaomi_spring.git",
       "branch": "main",
-      "device": "c2q"
+      "device": "spring"
     },
-    "withKernelSU": false,
+    "withKernelSU": true,
     "toolchains": [
       {
-        "repo": "https://android.googlesource.com/platform/prebuilts/gcc/linux-x86/aarch64/aarch64-linux-gnu-4.9",
-        "branch": "master",
-        "name": "gcc"
+        "repo": "",
+        "branch": "",
+        "name": ""
       },
       {
-        "repo": "https://gitlab.com/ThankYouMario/android_prebuilts_clang-standalone/",
-        "branch": "13",
-        "name": "clang"
+        "repo": "https://android.googlesource.com/platform/prebuilts/clang/host/linux-x86",
+/",
+        "branch": "android14-release",
+        "name": "clang-r487747c"
       }
     ],
     "params": {
       "ARCH": "arm64",
-      "CROSS_COMPILE": "aarch64-linux-android-",
-      "CLANG_TRIPLE": "aarch64-linux-gnu-",
+      "CROSS_COMPILE": "",
+      "CLANG_TRIPLE": "",
+      "LLVM=1",
+      "LLVM_IAS=1", 
       "AR": "",
       "CC": "clang"
     }
